@@ -1,0 +1,2 @@
+Salin binary Stockfish Android ARM64-v8a ke folder ini dan beri nama `stockfish`.
+File binary tidak disertakan dalam proyek.
